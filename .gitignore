@@ -99,7 +99,6 @@ tmp/
 # ========================
 
 # Secrets
-secrets/
 *.pem
 *.key
 *.crt
@@ -123,3 +122,6 @@ secrets/
 # Profiling data
 prof/
 .prof
+
+
+!.env.example

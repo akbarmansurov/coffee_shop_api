@@ -48,6 +48,18 @@ docker compose up --build
 API will be available at: http://localhost:8001
 
 
+JWT Keys
+This service uses JWT for authentication and requires private and public keys.
+You need to generate them manually before starting the application.
+Generate the keys:
+
+openssl genrsa -out secrets/jwt_private.pem 2048
+openssl rsa -in secrets/jwt_private.pem -pubout -out secrets/jwt_public.pem
+
+These files are ignored by .gitignore and should not be committed to the repository.
+The secrets folder itself remains in the project structure.
+
+
 Example Verification Task
 A Celery task sends a verification email after registration.
 Another periodic task removes unverified users after 48 hours.
