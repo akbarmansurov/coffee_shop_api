@@ -1,0 +1,73 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual env
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Bytecode and cache
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+.cache/
+__pycache__/
+
+# ========================
+# DOCKER / COMPOSE
+# ========================
+
+# Git
+.git/
+.gitignore
+
+# Docker itself
+Dockerfile
+docker-compose.yml
+
+# Local volumes / data
+postgres_data/
+redis_data/
+rabbitmq_data/
+
+# Alembic migration cache
+migrations/versions/
+
+# ========================
+# ENVIRONMENT & SECRETS
+# ========================
+
+.env
+.env.*
+.env.local
+.env.dev
+.env.prod
+secrets/
+
+# ========================
+# LOGS & TEMP FILES
+# ========================
+
+*.log
+debug.log
+*.out
+*.err
+*.tmp
+*.bak
+
+# ========================
+# EDITOR & OS FILES
+# ========================
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

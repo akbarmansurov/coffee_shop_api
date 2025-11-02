@@ -1,0 +1,125 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Logs and debug files
+*.log
+debug.log
+*.out
+*.err
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+.junit_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff (если вдруг используешь DRF)
+*.log
+local_settings.py
+db.sqlite3
+
+# Alembic migrations cache
+migrations/versions/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ========================
+# DOCKER / COMPOSE
+# ========================
+
+# Docker build artifacts
+postgres_data/
+redis_data/
+rabbitmq_data/
+__containers__/
+tmp/
+
+# Local environment files
+.env
+.env.*
+.env.local
+.env.dev
+.env.prod
+
+# ========================
+# MISC
+# ========================
+
+# Secrets
+secrets/
+*.pem
+*.key
+*.crt
+
+# Jupyter / notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# Cache
+.cache/
+*.tmp
+*.bak
+*.old
+
+# Python typing
+.mypy_cache/
+.pyre/
+.dmypy.json
+.pytype/
+
+# Profiling data
+prof/
+.prof
